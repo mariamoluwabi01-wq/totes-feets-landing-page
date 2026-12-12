@@ -149,7 +149,7 @@ h1::first-line {
 .dek {
   max-width: 390px;
   margin: 38px 0 0;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: 18px;
   line-height: 1.5;
   font-style: italic;
@@ -411,7 +411,7 @@ h1::first-line {
 .collaborate div > p {
   max-width: 590px;
   margin: 0 0 16px;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: 19px;
   line-height: 1.65;
 }
