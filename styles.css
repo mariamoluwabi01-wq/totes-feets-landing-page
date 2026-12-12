@@ -192,7 +192,7 @@ h1::first-line {
 
 .story-copy {
   max-width: 590px;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Times New Roman", Times, serif;
   font-size: clamp(19px, 2vw, 23px);
   line-height: 1.75;
 }
