@@ -83,26 +83,38 @@
             <p class="card-type">Listen</p>
             <span class="scene" aria-hidden="true">
               <svg class="scene-art scene-listen" viewBox="0 0 320 148" preserveAspectRatio="none">
-                <rect width="320" height="148" fill="#ed7138" />
-                <circle cx="286" cy="27" r="13" fill="#f9b743" />
-                <path d="M22 117h276" stroke="#171411" stroke-opacity=".22" />
-                <ellipse cx="113" cy="114" rx="72" ry="8" fill="#171411" opacity=".18" />
-                <g class="listening-shoe">
-                  <path d="M49 90c15-3 27-16 35-33l19 5c8 17 20 24 43 29 13 3 19 9 19 17v8H48c-9 0-13-5-10-12 2-6 5-11 11-14Z" fill="#fff5e8" stroke="#171411" stroke-width="4" stroke-linejoin="round" />
-                  <path d="m81 68 13 5 13-9 10 13 16 6-3 9-27-4-25-10Z" fill="#f4a13b" stroke="#171411" stroke-width="3" stroke-linejoin="round" />
-                  <path d="m94 74 13 8m-19-3 14 8m-22-3 14 8" stroke="#171411" stroke-width="3" stroke-linecap="round" />
-                  <path d="M40 104c24 5 65 7 125 3" fill="none" stroke="#171411" stroke-width="4" stroke-linecap="round" />
-                  <path d="M49 91 40 101m105-10 14 9" stroke="#ed7138" stroke-width="5" stroke-linecap="round" />
+                <defs>
+                  <linearGradient id="listen-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#4a2014" />
+                    <stop offset=".55" stop-color="#a84b27" />
+                    <stop offset="1" stop-color="#ed7138" />
+                  </linearGradient>
+                  <radialGradient id="listen-glow">
+                    <stop stop-color="#ffb16e" stop-opacity=".85" />
+                    <stop offset="1" stop-color="#ffb16e" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="320" height="148" fill="url(#listen-bg)" />
+                <circle class="listen-glow" cx="115" cy="73" r="78" fill="url(#listen-glow)" />
+                <path d="M0 119C63 95 120 102 172 120s95 14 148-11" fill="none" stroke="#fff4e8" stroke-opacity=".18" />
+                <g class="listen-headphones" fill="none" stroke="#fff4e8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M64 83V67a45 45 0 0 1 90 0v16" stroke-width="3" />
+                  <rect x="57" y="76" width="18" height="33" rx="8" fill="#211411" stroke="#ffb16e" stroke-width="2" />
+                  <rect x="143" y="76" width="18" height="33" rx="8" fill="#211411" stroke="#ffb16e" stroke-width="2" />
+                  <path d="M152 108c-9 13-22 18-39 18" stroke-width="2" />
+                  <circle cx="108" cy="126" r="4" fill="#ffb16e" stroke="none" />
                 </g>
-                <g class="sound-bars" fill="#fff5e8">
-                  <rect x="208" y="65" width="6" height="20" rx="3" />
-                  <rect x="222" y="53" width="6" height="44" rx="3" />
-                  <rect x="236" y="43" width="6" height="64" rx="3" />
-                  <rect x="250" y="58" width="6" height="34" rx="3" />
-                  <rect x="264" y="48" width="6" height="54" rx="3" />
-                  <rect x="278" y="67" width="6" height="18" rx="3" />
+                <g class="sound-bars" fill="#fff4e8">
+                  <rect x="204" y="66" width="3" height="15" rx="1.5" />
+                  <rect x="213" y="56" width="3" height="35" rx="1.5" />
+                  <rect x="222" y="45" width="3" height="56" rx="1.5" />
+                  <rect x="231" y="61" width="3" height="25" rx="1.5" />
+                  <rect x="240" y="50" width="3" height="47" rx="1.5" />
+                  <rect x="249" y="68" width="3" height="12" rx="1.5" />
+                  <rect x="258" y="57" width="3" height="34" rx="1.5" />
                 </g>
-                <text x="213" y="126" fill="#171411" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2">SOUND ON</text>
+                <path d="M194 112h78" stroke="#fff4e8" stroke-opacity=".38" />
+                <text x="194" y="128" fill="#fff4e8" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">LISTEN IN</text>
               </svg>
             </span>
             <h3>What Selling to AI Taught Me About the Internet Economy</h3>
@@ -115,22 +127,27 @@
             <p class="card-type">Read</p>
             <span class="scene" aria-hidden="true">
               <svg class="scene-art scene-read" viewBox="0 0 320 148" preserveAspectRatio="none">
-                <rect width="320" height="148" fill="#f6bd73" />
-                <circle cx="276" cy="34" r="22" fill="#fff2df" />
-                <path d="m269 34 6 6 11-14" fill="none" stroke="#ed7138" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-                <g class="reading-book">
-                  <path d="M54 43c22-8 43-6 62 3v73c-19-9-40-11-62-3Z" fill="#fff7eb" stroke="#171411" stroke-width="3" stroke-linejoin="round" />
-                  <path d="M116 46c20-9 42-11 65-3v73c-23-8-45-6-65 3Z" fill="#ffe5c4" stroke="#171411" stroke-width="3" stroke-linejoin="round" />
-                  <path d="M116 46v73" stroke="#ed7138" stroke-width="3" />
-                  <path d="M68 58c13-4 26-3 37 1m-37 10c13-4 26-3 37 1m-37 10c13-4 26-3 37 1m22-20c13-4 26-5 38-3m-38 13c13-4 26-5 38-3m-38 13c13-4 26-5 38-3" fill="none" stroke="#b65c31" stroke-width="2" stroke-linecap="round" />
+                <defs>
+                  <linearGradient id="read-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#27201a" />
+                    <stop offset="1" stop-color="#714126" />
+                  </linearGradient>
+                  <linearGradient id="read-page" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#fff5e8" />
+                    <stop offset="1" stop-color="#e7c9a6" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="148" fill="url(#read-bg)" />
+                <path d="M24 24h272M24 124h272" stroke="#fff4e8" stroke-opacity=".12" />
+                <g class="reading-book" fill="none" stroke-linejoin="round">
+                  <path d="M54 46c23-9 44-7 64 2v69c-20-9-41-11-64-2Z" fill="url(#read-page)" stroke="#fff4e8" stroke-width="2" />
+                  <path d="M118 48c21-9 43-11 66-2v69c-23-9-45-7-66 2Z" fill="#f4e3d0" stroke="#fff4e8" stroke-width="2" />
+                  <path d="M118 48v69" stroke="#e87940" stroke-width="2" />
+                  <path d="M67 60c16-5 30-4 42 1m-42 10c16-5 30-4 42 1m-42 10c16-5 30-4 42 1m20-22c15-5 29-6 43-4m-43 13c15-5 29-6 43-4m-43 13c15-5 29-6 43-4" stroke="#6c5545" stroke-opacity=".66" stroke-width="1.5" stroke-linecap="round" />
                 </g>
-                <g class="footsteps" fill="#171411">
-                  <ellipse cx="230" cy="89" rx="7" ry="13" transform="rotate(-25 230 89)" />
-                  <circle cx="223" cy="75" r="3" /><circle cx="228" cy="72" r="3" /><circle cx="233" cy="73" r="3" />
-                  <ellipse cx="258" cy="111" rx="7" ry="13" transform="rotate(22 258 111)" />
-                  <circle cx="263" cy="97" r="3" /><circle cx="268" cy="99" r="3" /><circle cx="271" cy="103" r="3" />
-                </g>
-                <text x="207" y="134" fill="#171411" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2">THE SHOE EDIT</text>
+                <path class="reading-orbit" d="M211 83c17-24 47-27 68-7s15 39-2 48" fill="none" stroke="#ff9a61" stroke-width="1.5" stroke-dasharray="3 5" />
+                <circle class="reading-mark" cx="264" cy="65" r="5" fill="#ff9a61" />
+                <text x="213" y="115" fill="#fff4e8" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.7">A PAGE FOR YOU</text>
               </svg>
             </span>
             <h3>A book or article to keep with you</h3>
@@ -142,23 +159,33 @@
             <p class="card-type">Watch</p>
             <span class="scene" aria-hidden="true">
               <svg class="scene-art scene-watch" viewBox="0 0 320 148" preserveAspectRatio="none">
-                <rect width="320" height="148" fill="#211e1a" />
-                <circle cx="273" cy="35" r="22" fill="#ed7138" />
-                <path d="M0 119h320" stroke="#f8e9d8" stroke-opacity=".24" />
+                <defs>
+                  <linearGradient id="watch-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#211714" />
+                    <stop offset="1" stop-color="#11100f" />
+                  </linearGradient>
+                  <linearGradient id="watch-screen-bg" x1="0" y1="0" x2="1" y2="1">
+                    <stop stop-color="#f6a15f" />
+                    <stop offset="1" stop-color="#8f4427" />
+                  </linearGradient>
+                </defs>
+                <rect width="320" height="148" fill="url(#watch-bg)" />
+                <path d="M30 30h70M220 118h70" stroke="#fff4e8" stroke-opacity=".18" />
                 <g class="watch-screen">
-                  <rect x="52" y="23" width="164" height="95" rx="8" fill="#fff5e8" stroke="#ed7138" stroke-width="5" />
-                  <rect x="61" y="32" width="146" height="76" rx="4" fill="#f3a34d" />
-                  <path d="M62 88c30-15 58-19 82-8 23 10 42 8 63-4v32H62Z" fill="#ed7138" />
-                  <path d="M94 78c10-2 17-11 22-23l10 3c5 11 12 16 26 19 7 2 10 5 10 10v5H93c-6 0-8-3-6-7 1-3 3-6 7-7Z" fill="#fff5e8" stroke="#211e1a" stroke-width="3" stroke-linejoin="round" />
-                  <path d="M99 91c15 3 37 3 64 1" fill="none" stroke="#211e1a" stroke-width="3" stroke-linecap="round" />
-                  <path d="m114 67 9 5m-13 1 9 5" stroke="#211e1a" stroke-width="2" stroke-linecap="round" />
+                  <rect x="56" y="25" width="164" height="96" rx="4" fill="#171411" stroke="#fff4e8" stroke-opacity=".78" stroke-width="1.5" />
+                  <rect x="64" y="33" width="148" height="80" fill="url(#watch-screen-bg)" />
+                  <path d="M64 95c30-16 56-23 81-13s44 11 67-5v36H64Z" fill="#4a2319" opacity=".72" />
+                  <path d="M102 91c13-3 21-14 27-29l12 4c6 13 15 19 30 23 7 2 11 6 11 12v4h-87c-6 0-9-4-6-8 2-3 6-5 13-6Z" fill="#fff4e8" stroke="#221711" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M105 105c22 3 46 3 75 0" fill="none" stroke="#221711" stroke-width="2" stroke-linecap="round" />
+                  <path d="M125 71 137 77m-18 2 12 7" stroke="#221711" stroke-width="1.5" stroke-linecap="round" />
                 </g>
-                <path d="M113 119v9m42-9v9m-50 0h59" stroke="#fff5e8" stroke-width="4" stroke-linecap="round" />
+                <path d="M120 122v9m39-9v9m-47 0h55" stroke="#fff4e8" stroke-opacity=".75" stroke-width="2" stroke-linecap="round" />
                 <g class="watch-play">
-                  <circle cx="252" cy="91" r="22" fill="#fff5e8" />
-                  <path d="m248 80 17 11-17 11Z" fill="#ed7138" />
+                  <circle cx="263" cy="72" r="25" fill="#ff792f" />
+                  <circle cx="263" cy="72" r="31" fill="none" stroke="#ff9a61" stroke-opacity=".38" />
+                  <path d="m258 61 17 11-17 11Z" fill="#171411" />
                 </g>
-                <text x="222" y="132" fill="#fff5e8" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">TAKE A LOOK</text>
+                <text x="226" y="124" fill="#fff4e8" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.5">NOW SHOWING</text>
               </svg>
             </span>
             <h3>Something to sit with</h3>
@@ -189,18 +216,22 @@
       <footer>
         <p data-reveal="up">Curated by</p>
         <p class="footer-brand" data-reveal="up">Totes&amp;Feets.ng</p>
+        <p class="social-heading" data-reveal="up">Find us around</p>
         <nav class="social-links" aria-label="Connect with Totes and Feets" data-reveal="up">
           <a href="https://wa.me/2348187725809" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.4-4.9A8.4 8.4 0 1 1 20.5 11.8Z"/><path d="M8.2 7.8c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 2 .2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-1.9.5-1-.2-2.2-.7-3.5-1.9-1.7-1.5-2.8-3.4-3-4.4-.2-.8.1-1.2.5-1.5Z"/></svg>
+            <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.2Z"/><path d="M8.2 7.8c.2-.4.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.7c.1.3.1.5-.1.7l-.6.6c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.4-1-.2-2.2-.7-3.5-1.9-1.6-1.5-2.6-3.2-2.9-4.2-.2-.7.1-1.2.4-1.5Z"/></svg></span>
             <span>WhatsApp</span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
           <a href="https://whatsapp.com/channel/0029Vb9WzZrGzzKL7X6taF1A" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m8 9 4 3 4-3m-8 6h8"/></svg>
-            <span>WhatsApp Channel</span>
+            <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.2Z"/><path d="M8.2 7.8c.2-.4.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.7c.1.3.1.5-.1.7l-.6.6c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.4-1.1.6-1.8.4-1-.2-2.2-.7-3.5-1.9-1.6-1.5-2.6-3.2-2.9-4.2-.2-.7.1-1.2.4-1.5Z"/><path class="broadcast-wave" d="M2.4 7.2a13 13 0 0 0 0 9.6M21.6 7.2a13 13 0 0 1 0 9.6"/></svg></span>
+            <span>Channel</span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
           <a href="https://www.instagram.com/totes_and_feets.ng/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.7" cy="6.5" r="1"/></svg>
+            <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5.25"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.65" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
             <span>Instagram</span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
           </a>
         </nav>
       </footer>
