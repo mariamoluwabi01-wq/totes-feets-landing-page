@@ -1,12 +1,13 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap");
 
 :root {
-  --ink: #171411;
-  --paper: #fff6eb;
-  --cream: #fffaf3;
-  --orange: #ed7a32;
-  --orange-dark: #a9461e;
-  --line: rgba(23, 20, 17, 0.16);
+  --ink: #11100f;
+  --paper: #11100f;
+  --cream: #f7f0e7;
+  --orange: #ff792f;
+  --orange-dark: #ff9254;
+  --panel: #1a1816;
+  --line: rgba(247, 240, 231, 0.14);
 }
 
 * {
@@ -45,7 +46,7 @@ html {
 body {
   margin: 0;
   background: var(--paper);
-  color: var(--ink);
+  color: var(--cream);
   font-family: "DM Sans", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -56,7 +57,7 @@ main {
 }
 
 .masthead {
-  height: 76px;
+  height: 74px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -90,13 +91,22 @@ main {
 
 .hero {
   position: relative;
-  min-height: 410px;
+  min-height: 455px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
   border-bottom: 1px solid var(--line);
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(245, 92, 30, 0.25), transparent 34%),
+    radial-gradient(ellipse at 30% 58%, rgba(101, 105, 31, 0.16), transparent 30%),
+    radial-gradient(ellipse at 70% 40%, rgba(205, 56, 23, 0.15), transparent 32%);
+  background-size: 130% 130%;
+  background-position: 48% 52%;
+  animation: hero-glow 9s ease-in-out infinite alternate;
 }
 
 .hero::after {
@@ -105,7 +115,7 @@ main {
   left: 50%;
   width: 132px;
   height: 1px;
-  background: var(--line);
+  background: rgba(247, 240, 231, 0.25);
   content: "";
   transform: translateX(-50%);
 }
@@ -124,8 +134,8 @@ main {
 }
 
 .eyebrow {
-  color: var(--orange-dark);
-  margin-bottom: 26px;
+  color: #ff9a61;
+  margin-bottom: 24px;
 }
 
 h1,
@@ -133,6 +143,7 @@ h2,
 h3 {
   font-family: "Playfair Display", Georgia, serif;
   font-weight: 500;
+  color: var(--cream);
 }
 
 h1 {
@@ -153,13 +164,14 @@ h1::first-line {
   font-size: 18px;
   line-height: 1.5;
   font-style: italic;
+  color: rgba(247, 240, 231, 0.76);
 }
 
 .story {
   display: grid;
   grid-template-columns: 38% 62%;
   gap: 0;
-  padding: 76px 0;
+  padding: 70px 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -168,7 +180,7 @@ h1::first-line {
 }
 
 .section-label {
-  color: var(--orange-dark);
+  color: #ff9a61;
   margin-bottom: 20px;
 }
 
@@ -195,6 +207,7 @@ h1::first-line {
   font-size: clamp(40px, 4.7vw, 56px);
   font-weight: 400;
   letter-spacing: -0.025em;
+  color: var(--cream);
 }
 
 .story-copy {
@@ -202,6 +215,7 @@ h1::first-line {
   font-family: "Times New Roman", Times, serif;
   font-size: clamp(18px, 1.7vw, 21px);
   line-height: 1.62;
+  color: rgba(247, 240, 231, 0.84);
 }
 
 .story-copy p {
@@ -211,7 +225,7 @@ h1::first-line {
 .story-copy p:first-child::first-letter {
   float: left;
   margin: 8px 10px 0 0;
-  color: var(--orange);
+  color: #ff9254;
   font-size: 74px;
   line-height: 0.72;
 }
@@ -220,13 +234,13 @@ h1::first-line {
   margin-top: 30px;
   padding-top: 19px;
   border-top: 1px solid var(--line);
-  color: var(--orange-dark);
+  color: #ff9a61;
   font-style: italic;
 }
 
 .discoveries {
   position: relative;
-  padding: 78px 0 88px;
+  padding: 66px 0 72px;
 }
 
 .discoveries-heading {
@@ -234,7 +248,7 @@ h1::first-line {
   align-items: end;
   justify-content: space-between;
   gap: 36px;
-  margin-bottom: 30px;
+  margin-bottom: 24px;
 }
 
 .discoveries-heading .section-label {
@@ -243,9 +257,9 @@ h1::first-line {
   gap: 9px;
   margin: 0 0 15px;
   padding: 7px 10px;
-  border: 1px solid rgba(169, 70, 30, 0.3);
+  border: 1px solid rgba(255, 146, 84, 0.35);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 121, 47, 0.08);
   font-size: 9px;
 }
 
@@ -261,12 +275,13 @@ h1::first-line {
   max-width: 620px;
   font-size: clamp(40px, 5vw, 58px);
   line-height: 0.98;
+  color: var(--cream);
 }
 
 .section-intro {
   max-width: 240px;
   margin: 0 0 5px;
-  color: rgba(23, 20, 17, 0.72);
+  color: rgba(247, 240, 231, 0.64);
   font-family: "Times New Roman", Times, serif;
   font-size: 18px;
   line-height: 1.45;
@@ -280,17 +295,17 @@ h1::first-line {
 
 .discovery-card {
   --reveal-delay: 0ms;
-  min-height: 360px;
+  min-height: 350px;
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   padding: 10px 12px 50px;
   overflow: hidden;
-  border: 1px solid rgba(23, 20, 17, 0.12);
+  border: 1px solid rgba(247, 240, 231, 0.12);
   border-radius: 12px;
-  background: rgba(255, 250, 243, 0.78);
-  color: var(--ink);
+  background: var(--panel);
+  color: var(--cream);
   text-decoration: none;
   transition:
     background 220ms ease,
@@ -308,14 +323,14 @@ h1::first-line {
 }
 
 .discovery-card:last-child {
-  border-right: 1px solid rgba(23, 20, 17, 0.12);
+  border-right: 1px solid rgba(247, 240, 231, 0.12);
 }
 
 .discovery-card:hover {
-  background: #fffaf3;
-  color: var(--ink);
+  background: #211d19;
+  color: var(--cream);
   transform: translateY(-5px);
-  box-shadow: 0 14px 28px rgba(64, 42, 26, 0.1);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.3), 0 0 26px rgba(255, 121, 47, 0.08);
 }
 
 .discovery-card:focus-visible {
@@ -403,8 +418,8 @@ h1::first-line {
   margin: 0;
   padding: 6px 9px;
   border-radius: 999px;
-  background: var(--cream);
-  color: var(--orange-dark);
+  background: #fff3e7;
+  color: #9e431d;
   font-size: 9px;
 }
 
@@ -417,7 +432,7 @@ h1::first-line {
 
 .card-owner {
   margin: 10px 10px 0;
-  color: var(--orange-dark);
+  color: #ff9a61;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -432,8 +447,8 @@ h1::first-line {
   left: 22px;
   bottom: 20px;
   margin: 0;
-  color: currentColor;
-  opacity: 0.58;
+  color: rgba(247, 240, 231, 0.6);
+  opacity: 1;
   font-size: 12px;
 }
 
@@ -448,9 +463,13 @@ h1::first-line {
   display: grid;
   grid-template-columns: 38% 62%;
   gap: 0;
-  padding: 78px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  margin: 0 0 62px;
+  padding: 48px;
+  border: 1px solid rgba(247, 240, 231, 0.13);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 88% 0%, rgba(245, 92, 30, 0.16), transparent 38%),
+    linear-gradient(120deg, #1a1816, #171513 65%, #1d1714);
 }
 
 .collaborate h2 {
@@ -459,6 +478,7 @@ h1::first-line {
   font-size: clamp(42px, 6vw, 68px);
   line-height: 1;
   letter-spacing: -0.035em;
+  color: var(--cream);
 }
 
 .collaborate div > p {
@@ -467,6 +487,7 @@ h1::first-line {
   font-family: "Times New Roman", Times, serif;
   font-size: 19px;
   line-height: 1.65;
+  color: rgba(247, 240, 231, 0.78);
 }
 
 .contact-link {
@@ -475,8 +496,8 @@ h1::first-line {
   gap: 16px;
   margin-top: 18px;
   padding-bottom: 7px;
-  color: var(--ink);
-  border-bottom: 1px solid var(--ink);
+  color: var(--cream);
+  border-bottom: 1px solid rgba(247, 240, 231, 0.65);
   font-size: 12px;
   font-weight: 600;
   text-transform: uppercase;
@@ -485,7 +506,7 @@ h1::first-line {
 }
 
 .contact-link span {
-  color: var(--orange);
+  color: #ff9a61;
   font-size: 18px;
 }
 
@@ -496,6 +517,11 @@ h1::first-line {
   to {
     transform: translateX(124px);
   }
+}
+
+@keyframes hero-glow {
+  from { background-position: 48% 52%; }
+  to { background-position: 52% 48%; }
 }
 
 @keyframes type-in {
@@ -533,7 +559,7 @@ h1::first-line {
 }
 
 footer {
-  min-height: 180px;
+  min-height: 155px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -547,6 +573,7 @@ footer p {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.16em;
+  color: rgba(247, 240, 231, 0.58);
 }
 
 .footer-brand {
@@ -569,13 +596,13 @@ footer p {
   gap: 9px;
   min-height: 42px;
   padding: 0 15px;
-  border: 1px solid rgba(169, 70, 30, 0.3);
+  border: 1px solid rgba(255, 146, 84, 0.38);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.28);
+  background: rgba(255, 121, 47, 0.07);
   font-family: "DM Sans", sans-serif;
   font-size: 12px;
   font-weight: 600;
-  color: var(--orange-dark);
+  color: #ff9a61;
   text-decoration: none;
   transition: color 180ms ease, background 180ms ease, transform 180ms ease;
 }
@@ -591,8 +618,8 @@ footer p {
 }
 
 .social-links a:hover {
-  color: var(--cream);
-  background: var(--orange-dark);
+  color: #171411;
+  background: var(--orange);
   transform: translateY(-2px);
 }
 
@@ -634,7 +661,7 @@ footer p {
   }
 
   .hero {
-    min-height: 360px;
+    min-height: 390px;
   }
 
   .hero::after {
@@ -651,7 +678,7 @@ footer p {
 
   .story {
     grid-template-columns: 1fr;
-    padding: 58px 0;
+    padding: 54px 0;
   }
 
   .story-heading {
@@ -667,13 +694,13 @@ footer p {
   }
 
   .discoveries {
-    padding: 58px 0 64px;
+    padding: 50px 0 56px;
   }
 
   .discoveries-heading {
     display: grid;
-    gap: 14px;
-    margin-bottom: 22px;
+    gap: 10px;
+    margin-bottom: 20px;
   }
 
   .discoveries-heading .section-label {
@@ -694,7 +721,7 @@ footer p {
   }
 
   .discovery-card {
-    min-height: 320px;
+    min-height: 330px;
     padding: 10px 12px 48px;
   }
 
@@ -710,7 +737,8 @@ footer p {
 
   .collaborate {
     grid-template-columns: 1fr;
-    padding: 58px 0;
+    margin-bottom: 44px;
+    padding: 28px 22px;
   }
 
   .collaborate h2 {
