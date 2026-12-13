@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap");
 
 :root {
   --ink: #171411;
@@ -188,6 +188,13 @@ h1::first-line {
   font-size: clamp(36px, 5vw, 58px);
   line-height: 1.06;
   letter-spacing: -0.035em;
+}
+
+.story h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(40px, 5.4vw, 64px);
+  font-weight: 400;
+  letter-spacing: -0.025em;
 }
 
 .story-copy {
@@ -504,21 +511,47 @@ footer p {
 
 .social-links {
   display: flex;
-  gap: 22px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 24px;
 }
 
 .social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 15px;
+  border: 1px solid rgba(169, 70, 30, 0.3);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: 12px;
+  font-weight: 600;
   color: var(--orange-dark);
   text-decoration: none;
+  transition: color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.social-links svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .social-links a:hover {
-  color: var(--orange-dark);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  color: var(--cream);
+  background: var(--orange-dark);
+  transform: translateY(-2px);
+}
+
+.social-links a:hover svg {
+  stroke: currentColor;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -615,7 +648,13 @@ footer p {
   }
 
   .social-links {
-    gap: 16px;
+    gap: 10px;
+  }
+
+  .social-links a {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 11px;
   }
 
   .collaborate {
