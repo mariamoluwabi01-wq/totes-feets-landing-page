@@ -56,7 +56,7 @@ main {
 }
 
 .masthead {
-  height: 92px;
+  height: 76px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -90,7 +90,7 @@ main {
 
 .hero {
   position: relative;
-  min-height: 520px;
+  min-height: 410px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -159,12 +159,12 @@ h1::first-line {
   display: grid;
   grid-template-columns: 38% 62%;
   gap: 0;
-  padding: 112px 0;
+  padding: 76px 0;
   border-bottom: 1px solid var(--line);
 }
 
 .story-heading {
-  padding-right: 60px;
+  padding-right: 42px;
 }
 
 .section-label {
@@ -192,7 +192,7 @@ h1::first-line {
 
 .story h2 {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(40px, 5.4vw, 64px);
+  font-size: clamp(40px, 4.7vw, 56px);
   font-weight: 400;
   letter-spacing: -0.025em;
 }
@@ -200,12 +200,12 @@ h1::first-line {
 .story-copy {
   max-width: 590px;
   font-family: "Times New Roman", Times, serif;
-  font-size: clamp(19px, 2vw, 23px);
-  line-height: 1.75;
+  font-size: clamp(18px, 1.7vw, 21px);
+  line-height: 1.62;
 }
 
 .story-copy p {
-  margin: 0 0 26px;
+  margin: 0 0 19px;
 }
 
 .story-copy p:first-child::first-letter {
@@ -217,44 +217,80 @@ h1::first-line {
 }
 
 .story-copy .question {
-  margin-top: 42px;
-  padding-top: 26px;
+  margin-top: 30px;
+  padding-top: 19px;
   border-top: 1px solid var(--line);
   color: var(--orange-dark);
   font-style: italic;
 }
 
 .discoveries {
-  padding: 112px 0;
+  position: relative;
+  padding: 78px 0 88px;
 }
 
 .discoveries-heading {
   display: flex;
   align-items: end;
   justify-content: space-between;
-  margin-bottom: 44px;
+  gap: 36px;
+  margin-bottom: 30px;
 }
 
 .discoveries-heading .section-label {
-  order: 2;
-  margin: 0 0 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 15px;
+  padding: 7px 10px;
+  border: 1px solid rgba(169, 70, 30, 0.3);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.34);
+  font-size: 9px;
+}
+
+.discoveries-heading .section-label::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange);
+  content: "";
+}
+
+.discoveries-heading h2 {
+  max-width: 620px;
+  font-size: clamp(40px, 5vw, 58px);
+  line-height: 0.98;
+}
+
+.section-intro {
+  max-width: 240px;
+  margin: 0 0 5px;
+  color: rgba(23, 20, 17, 0.72);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.45;
 }
 
 .link-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  gap: 16px;
 }
 
 .discovery-card {
   --reveal-delay: 0ms;
-  min-height: 382px;
+  min-height: 360px;
   position: relative;
-  display: block;
-  padding: 178px 30px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px 12px 50px;
+  overflow: hidden;
+  border: 1px solid rgba(23, 20, 17, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 250, 243, 0.78);
   color: var(--ink);
-  border-right: 1px solid var(--line);
   text-decoration: none;
   transition:
     background 220ms ease,
@@ -272,14 +308,14 @@ h1::first-line {
 }
 
 .discovery-card:last-child {
-  border-right: 0;
+  border-right: 1px solid rgba(23, 20, 17, 0.12);
 }
 
 .discovery-card:hover {
-  background: var(--ink);
-  color: var(--cream);
-  transform: translateY(-7px);
-  box-shadow: 0 16px 32px rgba(23, 20, 17, 0.12);
+  background: #fffaf3;
+  color: var(--ink);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(64, 42, 26, 0.1);
 }
 
 .discovery-card:focus-visible {
@@ -288,10 +324,13 @@ h1::first-line {
 }
 
 .scene {
-  position: absolute;
-  inset: 0 0 auto;
-  height: 148px;
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 145px;
   overflow: hidden;
+  flex: 0 0 145px;
+  border-radius: 8px;
 }
 
 .scene-art {
@@ -353,24 +392,31 @@ h1::first-line {
 
 .discovery-card:hover .card-owner,
 .discovery-card:focus-visible .card-owner {
-  color: #ffad68;
+  color: var(--orange-dark);
 }
 
 .card-type {
-  color: var(--orange);
-  margin: 0 0 14px;
-  font-size: 10px;
+  position: absolute;
+  z-index: 1;
+  top: 21px;
+  left: 23px;
+  margin: 0;
+  padding: 6px 9px;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--orange-dark);
+  font-size: 9px;
 }
 
 .discovery-card h3 {
-  max-width: 290px;
-  margin: 0;
-  font-size: 29px;
-  line-height: 1.12;
+  max-width: 310px;
+  margin: 16px 10px 0;
+  font-size: clamp(23px, 2.2vw, 29px);
+  line-height: 1.08;
 }
 
 .card-owner {
-  margin: 14px 0 0;
+  margin: 10px 10px 0;
   color: var(--orange-dark);
   font-size: 11px;
   font-weight: 600;
@@ -383,8 +429,8 @@ h1::first-line {
 
 .card-note {
   position: absolute;
-  left: 34px;
-  bottom: 30px;
+  left: 22px;
+  bottom: 20px;
   margin: 0;
   color: currentColor;
   opacity: 0.58;
@@ -393,8 +439,8 @@ h1::first-line {
 
 .arrow {
   position: absolute;
-  right: 34px;
-  bottom: 28px;
+  right: 20px;
+  bottom: 16px;
   font-size: 22px;
 }
 
@@ -402,7 +448,7 @@ h1::first-line {
   display: grid;
   grid-template-columns: 38% 62%;
   gap: 0;
-  padding: 112px 0;
+  padding: 78px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -580,7 +626,7 @@ footer p {
   }
 
   .masthead {
-    height: 74px;
+    height: 68px;
   }
 
   .edition {
@@ -588,7 +634,7 @@ footer p {
   }
 
   .hero {
-    min-height: 430px;
+    min-height: 360px;
   }
 
   .hero::after {
@@ -605,11 +651,11 @@ footer p {
 
   .story {
     grid-template-columns: 1fr;
-    padding: 72px 0;
+    padding: 58px 0;
   }
 
   .story-heading {
-    padding: 0 0 44px;
+    padding: 0 0 28px;
   }
 
   .story h2 {
@@ -621,15 +667,26 @@ footer p {
   }
 
   .discoveries {
-    padding: 72px 0;
+    padding: 58px 0 64px;
   }
 
   .discoveries-heading {
-    display: block;
+    display: grid;
+    gap: 14px;
+    margin-bottom: 22px;
   }
 
   .discoveries-heading .section-label {
-    margin: 0 0 20px;
+    margin: 0 0 12px;
+  }
+
+  .discoveries-heading h2 {
+    font-size: clamp(38px, 11vw, 48px);
+  }
+
+  .section-intro {
+    max-width: 275px;
+    font-size: 16px;
   }
 
   .link-grid {
@@ -637,14 +694,8 @@ footer p {
   }
 
   .discovery-card {
-    min-height: 360px;
-    padding: 174px 26px 58px;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .discovery-card:last-child {
-    border-bottom: 0;
+    min-height: 320px;
+    padding: 10px 12px 48px;
   }
 
   .social-links {
@@ -659,7 +710,7 @@ footer p {
 
   .collaborate {
     grid-template-columns: 1fr;
-    padding: 72px 0;
+    padding: 58px 0;
   }
 
   .collaborate h2 {
